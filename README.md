@@ -1,19 +1,52 @@
-# Welcome to your Expo app 👋
+# AidConnect - Disaster Response & Relief Network 🚨
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A comprehensive mobile application for disaster response and relief coordination, connecting people in need with volunteers and emergency services.
 
-## Get started
+## 📱 Features
 
-1. Install dependencies
+### Core Features
+
+- **User Authentication**: Secure login and registration with Firebase
+- **Home Dashboard**: Real-time alerts, nearby requests, and quick actions
+- **Request Assistance**: Browse and respond to help requests with location filtering
+- **Alerts & Map**: View emergency alerts and incidents on map
+- **Real-time Chat**: Communicate with volunteers and request handlers
+- **Volunteer System**: Register as a volunteer and respond to requests
+- **Profile Management**: Account management, activity history, and ratings
+- **Settings**: Customize notifications, emergency contacts, preferences
+
+### Technical Features
+
+- SQLite Database for local storage
+- Offline support
+- Real-time location tracking
+- Push notifications
+- Multi-language support (coming soon)
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js (v18+)
+- npm or yarn
+- Expo CLI: `npm install -g expo-cli`
+- iOS Simulator (Mac) or Android Studio
+
+### Installation
+
+1. **Install dependencies**
 
    ```bash
    npm install
    ```
 
-2. Start the app
+2. **Configure Firebase**
+   - Update `src/firebase/firebaseConfig.ts` with your credentials
+   - Enable Authentication, Firestore, and Storage
 
+3. **Start the development server**
    ```bash
-   npx expo start
+   npm start
    ```
 
 In the output, you'll find options to open the app in a

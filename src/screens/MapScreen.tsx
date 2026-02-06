@@ -32,6 +32,7 @@ const getMagnitudeColor = (magnitude: number): string => {
 };
 
 export const MapScreen = () => {
+  console.log("MapScreen rendered");
   const mapRef = useRef<MapView>(null);
   const [region, setRegion] = useState<Region>(DEFAULT_REGION);
   const [userLocation, setUserLocation] = useState<{
